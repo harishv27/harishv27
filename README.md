@@ -2,8 +2,8 @@
 
 # Harish V
 
-**AI Application Developer**
-M.Sc. AI & ML, VIT Vellore · Tamil Nadu, India
+**AI Application Developer** 
+
 
 **Open to freelance projects, internships and full-time roles**
 
